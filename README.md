@@ -96,3 +96,11 @@ Add screenshots of the three Power BI report pages here when available.
 
 ## Disclaimer
 All customer and financial records in this project are fictional. No real customer information or confidential banking data is used.
+
+## How to Use the Power BI Dashboard
+
+1. Open `PowerBI/Banking_Risk_Dashboard.pbix` using Power BI Desktop.
+2. Review the Executive Financial Overview page for overall banking KPIs.
+3. Open Loan Portfolio Analysis to compare loan categories, branches, cities and employment types.
+4. Open Repayment and Risk Analysis to review repayment trends, overdue accounts and risk categories.
+5. Use the slicers to filter the report and explore the data.
