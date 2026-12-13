@@ -1,0 +1,23 @@
+BANKING RISK ANALYSIS - DATA QUALITY ISSUES
+
+All records are fictional and generated for training.
+
+1. Customer_Details:
+   - Missing customer name and city.
+   - Invalid age (-5).
+   - Unusually high monthly income.
+   - One duplicate Customer_ID record.
+
+2. Loan_Applications:
+   - Negative loan amount.
+   - Unusually high interest rate.
+   - Inconsistent loan status label.
+   - Multiple date formats.
+
+3. Repayment_History:
+   - Unusually high payment amount.
+   - Inconsistent payment status labels.
+   - Missing payment status.
+   - Multiple date formats.
+
+These issues are intentionally introduced for Excel cleaning practice.
